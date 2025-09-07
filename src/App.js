@@ -1,25 +1,23 @@
-import logo from './logo.svg';
 import './App.css';
+import { Routes, Route } from 'react-router-dom';
+import { Header,Container,Footer,Home,Clubs,Evenements,Contact,SallesActivites } from './Components/index';
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <>
+     <Header/>
+      <Container/>
+      <Footer/>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/clubs" element={<Clubs />} />
+        <Route path="/evenements" element={<Evenements />} />
+        <Route path="/salles-activites" element={<SallesActivites />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </>
+  )
 }
 
 export default App;

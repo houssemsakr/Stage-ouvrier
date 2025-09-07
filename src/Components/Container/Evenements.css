@@ -1,0 +1,91 @@
+/*----------------------Product---------------*/
+.title
+{
+    text-align:center;
+    font-size:3rem;
+    padding:0.5rem;
+    color:rgb(236, 35, 119);
+}
+.title span
+{
+    color:limegreen;
+}
+.events-product .inner-events-row
+{
+   display: flex;
+   align-items: center;
+   justify-content:center;
+   flex-wrap: wrap; 
+}
+.events-product .inner-events-col
+{
+    max-width: 1300px;
+    background:#fff;
+    height: 27rem;
+    flex:1 1 20rem;
+    padding:1.2rem;
+    margin:1.5rem;
+    border-radius:1rem;
+    box-shadow:0 .3rem .6rem rgb(236, 35, 119);
+    text-align: center;
+}
+.events-product .inner-events-col:hover 
+{
+    transition:.5s ease;
+    transform:translateY(-.5rem);
+}
+.events-product .inner-events-col img 
+{
+    height: 15rem;
+    width:100%;
+    object-fit: cover;
+}
+.events-product .inner-events-col .events-price p
+{
+  position:absolute;     
+  width: 2.7rem;
+  height: auto;
+  margin-top:-1.2rem;
+  margin-left: 8rem;
+  padding:.8rem .1rem;
+  text-align: center;
+  font-size: 1.2rem;
+  border:none;
+  border-radius:5rem;
+  background:lightgray;
+  color:#000;
+}
+.events-star
+{
+    color: #FFDF00;
+    position:relative;
+    margin-top: 1.7rem;
+}
+.events-product .inner-events-col h2
+{
+    padding: .5rem 0;
+    color:darkblue;
+    font-size:1.6rem;
+    letter-spacing:.1rem;
+}
+.events-product .inner-events-col h3 
+{
+    color:gray;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.events-product .inner-events-col p 
+{
+    color:gray;
+    font-size: 1rem;
+    font-weight: 500;
+    padding:.5rem 0;
+}
+@media(max-width:768px)
+{
+    .title
+    {
+        text-align:center;
+        font-size:2rem;
+    }
+}

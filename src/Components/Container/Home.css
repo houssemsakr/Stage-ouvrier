@@ -1,0 +1,75 @@
+/*----------------section-------------*/
+.home 
+{
+    background:linear-gradient(rgba(241, 155, 155, 0.5),rgba(0, 0, 0, 0.5)),url('../../assets/images/acceuil.jpg');
+   
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+}
+.home h1 
+{
+    padding-top:20%;
+    font-size:4rem;
+    text-shadow: 2px 2px #fa4975;
+    letter-spacing: 1px;
+}
+.home p 
+{
+    font-size:1.5rem;
+    line-height:2rem;
+}
+.home-btn
+{
+    padding:20px 0;
+}
+.home-btn button
+{
+    width:15rem;
+    padding: 12px 15px;
+    border:none;
+    border-radius:5px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-align: center;
+    letter-spacing: 1px;
+    color:#fff;
+    background:rgb(236, 35, 119); 
+}
+button i 
+{
+    margin-left: .5rem;
+   font-size:1rem;
+   text-align: center;
+   transition: 2s ease;
+   animation: animate .5s ease infinite;
+}
+button:hover 
+{
+    background:rgb(228, 3, 96);
+    
+}
+@keyframes animate 
+{
+    0%
+    {
+        transform:translateX(-5px);
+    }
+    100% 
+    {
+        transform: translateX(5px);
+    }
+}
+@media(max-width:768px)
+{
+    .home h1 
+    {
+        font-size: 3rem;
+        padding-top: 50%;
+    }
+    .home p 
+    {
+        font-size:1.2rem;
+    }   
+}
